@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\nazi\nazi\bin\Debug\netcoreapp3.1\nazi.exe
+C:\Users\Admin\Desktop\nazi\nazi\bin\Debug\netcoreapp3.1\nazi.deps.json
+C:\Users\Admin\Desktop\nazi\nazi\bin\Debug\netcoreapp3.1\nazi.runtimeconfig.json
+C:\Users\Admin\Desktop\nazi\nazi\bin\Debug\netcoreapp3.1\nazi.runtimeconfig.dev.json
+C:\Users\Admin\Desktop\nazi\nazi\bin\Debug\netcoreapp3.1\nazi.dll
+C:\Users\Admin\Desktop\nazi\nazi\bin\Debug\netcoreapp3.1\nazi.pdb
+C:\Users\Admin\Desktop\nazi\nazi\obj\Debug\netcoreapp3.1\nazi.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\nazi\nazi\obj\Debug\netcoreapp3.1\nazi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\nazi\nazi\obj\Debug\netcoreapp3.1\nazi.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\nazi\nazi\obj\Debug\netcoreapp3.1\nazi.AssemblyInfo.cs
+C:\Users\Admin\Desktop\nazi\nazi\obj\Debug\netcoreapp3.1\nazi.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\nazi\nazi\obj\Debug\netcoreapp3.1\nazi.dll
+C:\Users\Admin\Desktop\nazi\nazi\obj\Debug\netcoreapp3.1\nazi.pdb
+C:\Users\Admin\Desktop\nazi\nazi\obj\Debug\netcoreapp3.1\nazi.genruntimeconfig.cache
